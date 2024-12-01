@@ -86,13 +86,18 @@ def ipn_listener(request):
 
 Common Issues and Solutions
 
-    Delayed Confirmations:
+Delayed Confirmations:
+
         * Problem: The payment status may remain "Pending" for a while.
         * Solution: Inform users that some cryptocurrencies require multiple confirmations.
-    Mismatch in Amount:
+
+Mismatch in Amount:
+
         * Problem: The user sends an incorrect amount.
         * Solution: Validate the amount in your IPN listener and handle discrepancies.
-    Invalid IPN Signature:
+
+Invalid IPN Signature:
+
         * Problem: The IPN signature doesn't match.
         * Solution: Double-check your secret and the signature generation logic.
 
