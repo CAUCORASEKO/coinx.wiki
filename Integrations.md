@@ -12,6 +12,7 @@ CoinX integrates with Binance API to fetch real-time trading data and manage use
 - **Error Handling**: Any API-related errors are caught and logged for debugging.
 
 ### Example API Usage
+
 ```python
 from binance.client import Client
 
@@ -25,6 +26,7 @@ balances = account_info['balances']
 # Get open orders
 open_orders = client.get_open_orders()
 
+```
 
 #  Possible Issues
 
