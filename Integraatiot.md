@@ -52,3 +52,21 @@ def ipn_listener(request):
                 return JsonResponse({'status': 'success', 'message': 'Maksu kirjattu'})
 
     return JsonResponse({'status': 'error', 'message': 'Virheellinen IPN tai pyyntö'})
+```
+
+## Yleiset ongelmat ja ratkaisut
+
+# Viivästyneet vahvistukset:
+
+* Ongelma: Maksun tila voi pysyä "Pending" jonkin aikaa.
+* Ratkaisu: Ilmoita käyttäjille, että tietyt kryptovaluutat vaativat useita vahvistuksia.
+
+# Summaero:
+
+* Ongelma: Käyttäjä lähettää väärän summan.
+* Ratkaisu: Vahvista summa IPN-kuuntelijassa ja käsittele poikkeamat.
+
+# Virheellinen IPN-allekirjoitus:
+
+* Ongelma: IPN:n allekirjoitus ei täsmää.
+* Ratkaisu: Tarkista salaisuus ja allekirjoituksen generointilogiikka.
