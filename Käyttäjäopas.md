@@ -2,12 +2,12 @@
 
 ## Tilin luominen
 Tilin luomiseksi:
-1. Siirry [Rekisteröitymissivulle](./FI/Rekisteröidy).
+1. Siirry Rekisteröitymissivulle.
 2. Syötä henkilötiedot ja API-avaimet.
 3. Lähetä lomake ja vahvista sähköpostisi.
 
 ## Kirjautuminen
-- Käytä [Kirjautumissivua](./FI/Kirjaudu) kirjautuaksesi tilillesi.
+- Käytä Kirjautumissivua. kirjautuaksesi tilillesi.
 - Unohtunut salasana? Käytä salasanan palautuslinkkiä.
 
 ## Ylläpitopaneeli
