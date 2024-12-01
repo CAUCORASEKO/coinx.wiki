@@ -7,7 +7,7 @@ To create a new account:
 3. Submit the form and confirm your email.
 
 ## Logging In
-- Use the [Login Page](./EN/Login) to access your account.
+- Use the  to access your account.
 - Forgot your password? Use the password reset link.
 
 ## Admin Panel
