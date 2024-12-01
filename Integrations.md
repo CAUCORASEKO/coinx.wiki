@@ -64,7 +64,7 @@ response = api.create_transaction(
 
 # Common Errors
 
-    Invalid HMAC Signature: Ensure the private key is correct and the signature generation process matches CoinPayments' documentation.
-    Delayed Confirmations: Transaction confirmations may take longer depending on the cryptocurrency network.
+* Invalid HMAC Signature: Ensure the private key is correct and the signature generation process matches CoinPayments' documentation.
+* Delayed Confirmations: Transaction confirmations may take longer depending on the cryptocurrency network.
 
 
