@@ -30,27 +30,28 @@ open_orders = client.get_open_orders()
 
 #  Possible Issues
 
-    API Rate Limits: Requests exceeding Binance's rate limits may be rejected. Implement caching to reduce unnecessary API calls.
-    Connection Errors: Use robust exception handling to manage network issues.
+*  API Rate Limits: Requests exceeding Binance's rate limits may be rejected. Implement caching to reduce unnecessary API calls.
+*  Connection Errors: Use robust exception handling to manage network issues.
 
 ## CoinPayments API
 
 CoinX uses CoinPayments API for handling cryptocurrency transactions. This integration supports:
 
-    Creating and managing payment transactions.
-    Validating payments with Instant Payment Notifications (IPN).
+* Creating and managing payment transactions.
+* Validating payments with Instant Payment Notifications (IPN).
 
 # Key Features
 
-    Transaction Creation: The system generates unique wallet addresses for each transaction.
-    IPN Listener: A webhook validates incoming payments and updates the database.
+* Transaction Creation: The system generates unique wallet addresses for each transaction.
+* IPN Listener: A webhook validates incoming payments and updates the database.
 
 # Example API Usage
 
-from web.coinpayments_api import CoinPaymentsAPI
+* from web.coinpayments_api import CoinPaymentsAPI
 
 # Initialize the API client
-api = CoinPaymentsAPI(public_key, private_key)
+
+  api = CoinPaymentsAPI(public_key, private_key)
 
 # Create a new transaction
 
