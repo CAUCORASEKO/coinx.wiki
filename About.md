@@ -12,4 +12,4 @@ CoinX is a Django-based application designed to manage users, subscriptions, and
 - [User Guide](./User_Guide/User-Guide)
 - [Technical Documentation](./Technical_Documentation/Technical-Documentation)
 - [Integrations](./Integrations/Integrations)
-- [FAQ](./EN/FAQ)
+- [FAQ](./FAQ/FAQ)
