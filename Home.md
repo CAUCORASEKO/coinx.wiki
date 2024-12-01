@@ -1,7 +1,7 @@
 # Welcome to the CoinX Wiki!
 
 ## Choose your language | Valitse kielesi
-- [English Documentation](./EN/Home)
+- [English Documentation](./About/Home)
 - [Suomenkielinen dokumentaatio](./FI/Etusivu)
 
 2. Rakenteen jakaminen kielten mukaan
