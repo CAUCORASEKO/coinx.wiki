@@ -12,4 +12,4 @@ CoinX on Django-pohjainen sovellus, joka hallitsee käyttäjiä, tilauksia ja kr
 - [Käyttäjäopas](./Käyttäjäopas/Käyttäjäopas)
 - [Tekninen dokumentaatio](./Tekninen_Dokumentaatio/Tekninen-dokumentaatio)
 - [Integraatiot](./Integraatiot/Integraatiot)
-- [UKK](./FI/UKK)
+- [UKK](./UKK/UKK)
