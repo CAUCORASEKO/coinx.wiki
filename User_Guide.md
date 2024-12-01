@@ -2,12 +2,12 @@
 
 ## Registering an Account
 To create a new account:
-1. Go to the [Registration Page](./EN/Register).
+1. Go to the Registration Page.
 2. Enter your personal details and API keys.
 3. Submit the form and confirm your email.
 
 ## Logging In
-- Use the  to access your account.
+- Use the Login Page to access your account.
 - Forgot your password? Use the password reset link.
 
 ## Admin Panel
