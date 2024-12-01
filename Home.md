@@ -2,7 +2,7 @@
 
 ## Choose your language | Valitse kielesi
 - [English Documentation](./About/Home)
-- [Suomenkielinen dokumentaatio](./FI/Etusivu)
+- [Suomenkielinen dokumentaatio](./Tietoja/Etusivu)
 
 2. Rakenteen jakaminen kielten mukaan
 
