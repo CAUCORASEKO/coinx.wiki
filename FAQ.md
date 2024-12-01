@@ -53,7 +53,8 @@ A memo is additional information required by certain cryptocurrency networks (e.
 The dashboard will show a message indicating data could not be retrieved. Ensure your API keys are correct, and try again later.
 
 ### How do administrators manage user accounts?
-Administrators can activate/deactivate accounts and delete users from the Admin Panel.
+
+- Administrators can activate/deactivate accounts and delete users from the Admin Panel.
 ---
 
 ## Support Questions
